@@ -2,6 +2,9 @@
 .claude/
 .vercel/
 
+# Local secrets (vercel link writes .env.local)
+.env*
+
 # OS clutter
 .DS_Store
 Thumbs.db
