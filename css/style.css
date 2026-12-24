@@ -1001,7 +1001,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   transition: stroke-dashoffset 1.8s var(--ease) 0.3s;
 }
 .is-visible .gauge-fill,
-html:not(.js) .gauge-fill { stroke-dashoffset: 65.35; }
+html:not(.js) .gauge-fill { stroke-dashoffset: 65.03; }
 .gauge-label { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; }
 .gauge-val { font: 800 clamp(2.1rem, 3vw, 2.6rem)/1 var(--font-display); }
 .gauge-sub { margin-top: 0.45rem; font: 500 0.66rem/1 var(--font-mono); letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }

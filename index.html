@@ -170,7 +170,7 @@
           <li><span class="stat-num" data-count="4" data-pad="2">04</span><span class="stat-label">End-to-end projects</span></li>
           <li><span class="stat-num" data-count="96" data-suffix="%">96%</span><span class="stat-label">AgriDoc validation accuracy</span></li>
           <li><span class="stat-num" data-count="95" data-suffix="%">95%</span><span class="stat-label">NIDS detection accuracy</span></li>
-          <li><span class="stat-num" data-count="7.92" data-decimals="2">7.92</span><span class="stat-label">CGPA at VIT Vellore</span></li>
+          <li><span class="stat-num" data-count="7.93" data-decimals="2">7.93</span><span class="stat-label">CGPA at VIT Vellore</span></li>
         </ul>
       </div>
     </section>
@@ -240,12 +240,12 @@
           <article class="skill-card frame reveal">
             <div class="skill-head"><span class="skill-icon"><svg class="ic" aria-hidden="true"><use href="#i-network"/></svg></span><span class="skill-id">mod_03</span></div>
             <h3>AI / ML</h3>
-            <ul class="tags"><li>TensorFlow</li><li>Pandas</li><li>NumPy</li><li>MobileNetV2</li><li>SCNet</li><li>Transfer Learning</li></ul>
+            <ul class="tags"><li>TensorFlow</li><li>PyTorch</li><li>scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Deep Learning</li><li>Computer Vision</li><li>CNN</li><li>Transfer Learning</li><li>MobileNetV2</li></ul>
           </article>
           <article class="skill-card frame reveal">
             <div class="skill-head"><span class="skill-icon"><svg class="ic" aria-hidden="true"><use href="#i-db"/></svg></span><span class="skill-id">mod_04</span></div>
             <h3>Databases</h3>
-            <ul class="tags"><li>MySQL</li><li>MongoDB</li></ul>
+            <ul class="tags"><li>SQL</li><li>MySQL</li><li>MongoDB</li></ul>
           </article>
           <article class="skill-card frame reveal">
             <div class="skill-head"><span class="skill-icon"><svg class="ic" aria-hidden="true"><use href="#i-radio"/></svg></span><span class="skill-id">mod_05</span></div>
@@ -265,10 +265,10 @@
     <div class="marquee">
       <div class="marquee-track">
         <div class="marquee-group">
-          <span>C++</span><i>✦</i><span>Python</span><i>✦</i><span>TensorFlow</span><i>✦</i><span>Flask</span><i>✦</i><span>ESP32</span><i>✦</i><span>MQTT</span><i>✦</i><span>Java</span><i>✦</i><span>MySQL</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Azure AI</span><i>✦</i><span>Streamlit</span><i>✦</i><span>REST APIs</span><i>✦</i>
+          <span>C++</span><i>✦</i><span>Python</span><i>✦</i><span>TensorFlow</span><i>✦</i><span>PyTorch</span><i>✦</i><span>scikit-learn</span><i>✦</i><span>Flask</span><i>✦</i><span>ESP32</span><i>✦</i><span>MQTT</span><i>✦</i><span>Java</span><i>✦</i><span>MySQL</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Azure AI</span><i>✦</i><span>Streamlit</span><i>✦</i><span>REST APIs</span><i>✦</i>
         </div>
         <div class="marquee-group">
-          <span>C++</span><i>✦</i><span>Python</span><i>✦</i><span>TensorFlow</span><i>✦</i><span>Flask</span><i>✦</i><span>ESP32</span><i>✦</i><span>MQTT</span><i>✦</i><span>Java</span><i>✦</i><span>MySQL</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Azure AI</span><i>✦</i><span>Streamlit</span><i>✦</i><span>REST APIs</span><i>✦</i>
+          <span>C++</span><i>✦</i><span>Python</span><i>✦</i><span>TensorFlow</span><i>✦</i><span>PyTorch</span><i>✦</i><span>scikit-learn</span><i>✦</i><span>Flask</span><i>✦</i><span>ESP32</span><i>✦</i><span>MQTT</span><i>✦</i><span>Java</span><i>✦</i><span>MySQL</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Azure AI</span><i>✦</i><span>Streamlit</span><i>✦</i><span>REST APIs</span><i>✦</i>
         </div>
       </div>
     </div>
@@ -375,15 +375,15 @@
               <div class="proj-meta"><span class="proj-id">prj_04</span><span class="proj-cat">Medical AI</span></div>
               <span class="proj-status wip">In progress</span>
             </div>
-            <h3>Parkinson's Early Detection</h3>
-            <p class="proj-sub">Multimodal AI framework using SCNet</p>
-            <div class="proj-metric"><span class="metric-val">SCNet</span><span class="metric-label">multimodal deep learning</span></div>
+            <h3>Parkinson's Risk Scoring</h3>
+            <p class="proj-sub">Smartwatch-based screening with machine learning</p>
+            <div class="proj-metric"><span class="metric-val">0.825</span><span class="metric-label">AUROC · held-out test set</span></div>
             <ul class="proj-points">
-              <li>Developing a deep learning system based on the SCNet architecture to support early, timely diagnosis of Parkinson's disease.</li>
-              <li>Exploring multimodal inputs to improve diagnostic accuracy compared with single-source approaches.</li>
-              <li>Performing data preprocessing, model training and evaluation using accuracy, precision, recall and F1-score.</li>
+              <li>Building a machine learning pipeline that turns smartwatch accelerometer and gyroscope signals into a motor-pattern risk score for clinician review, using the public PADS dataset (469 participants).</li>
+              <li>Extracted 1,064 time- and frequency-domain features per person and compared gradient boosting, logistic regression and a 1D-CNN using subject-level cross-validation to prevent data leakage.</li>
+              <li>Achieved 0.825 AUROC (95% CI 0.71–0.92) for Parkinson's vs healthy controls on a held-out test set of 71 people.</li>
             </ul>
-            <ul class="tags" aria-label="Tech stack"><li>Python</li><li>Deep Learning</li><li>SCNet</li><li>TensorFlow / PyTorch</li></ul>
+            <ul class="tags" aria-label="Tech stack"><li>Python</li><li>scikit-learn</li><li>PyTorch</li><li>Signal Processing</li><li>Machine Learning</li></ul>
           </article>
 
         </div>
@@ -414,7 +414,7 @@
                 <li>Deep Learning</li>
               </ul>
             </div>
-            <div class="gauge" role="img" aria-label="CGPA 7.92 out of 10">
+            <div class="gauge" role="img" aria-label="CGPA 7.93 out of 10">
               <svg viewBox="0 0 140 140" aria-hidden="true">
                 <defs>
                   <linearGradient id="gauge-grad" x1="0" y1="0" x2="1" y2="1">
@@ -427,7 +427,7 @@
                 <circle class="gauge-track" cx="70" cy="70" r="50"/>
                 <circle class="gauge-fill" cx="70" cy="70" r="50"/>
               </svg>
-              <div class="gauge-label" aria-hidden="true"><span class="gauge-val">7.92</span><span class="gauge-sub">cgpa / 10</span></div>
+              <div class="gauge-label" aria-hidden="true"><span class="gauge-val">7.93</span><span class="gauge-sub">cgpa / 10</span></div>
             </div>
           </article>
           <article class="edu-school frame reveal">
